@@ -253,10 +253,9 @@ export const SITE_DATA = {
     {
       id: "Espie-Shooter-2026",
       title: "BHB's Espie x DHK Shooter of ICKKS",
-      dob: "2026-12-07",
+      birthDate: "2026-12-07",
       count: "7",
-      malePrice: 3000,
-      famalePrice: 4000,
+      Price: "Males: $3000 | Females: $4000",
       description: "Now accepting deposits and reservations",
 
       featuredImage:
