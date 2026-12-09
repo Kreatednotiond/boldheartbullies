@@ -275,8 +275,10 @@ Thank you.`;
                   >
                     Litter
                   </div>
-
-                  <div style={{ fontWeight: 800 }}>{p.status}</div>
+                  
+                  <div style={{ fontWeight: 800 }}>
+                  {p.count != null ? `${p.count} Puppies` : p.status}
+                  </div>
                 </div>
 
                 {/* PRICING */}
