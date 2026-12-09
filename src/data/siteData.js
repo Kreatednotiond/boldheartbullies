@@ -249,9 +249,42 @@ export const SITE_DATA = {
     },
   ],
 
-  puppies: [],
-  contracts: [],
+  puppies: [
+    {
+      id: "Espie-Shooter-2026",
+      title: "BHB's Espie x DHK Shooter of ICKKS",
+      dob: "2026-12-07",
+      count: "7",
+      malePrice: 3000,
+      famalePrice: 4000,
+      description: "Now accepting deposits and reservations",
 
+      featuredImage:
+      "/assets/breedings/espie_shooter/2.JPEG",
+
+      parents: {
+        sire: { name: "Shooter", hero: "/assets/dogs/outside/shooter/hero.jpeg" },
+        dam: { name: "Espie", hero: "/assets/dogs/dams/espie/hero.jpg" },
+      },
+      pedigree: {
+        name: "Pedigree",
+        photos: [
+          "/assets/breedings/espie_shooter/2.JPEG",
+        ],
+      },
+      available: [
+        { id: "male1", sex: "Male", status: "Reserved", price: "Reserved", },
+        { id: "male2", sex: "Male", status: "Available", price: "$3000", photo: "/assets/available_puppies/espie_shooter/mock.png", },
+        { id: "male3", sex: "Male", status: "Available", price: "$3000", photo: "/assets/available_puppies/espie_shooter/mock.png", },
+        { id: "Famale1", sex: "Female", status: "Reserved", price: "Reserved", photo: "/assets/available_puppies/espie_shooter/mock.png", },
+        { id: "Famale2", sex: "Female", status: "Available", price: "$4000", photo: "/assets/available_puppies/espie_shooter/mock.png", },
+        { id: "Famale3", sex: "Female", status: "Available", price: "$4000", photo: "/assets/available_puppies/espie_shooter/mock.png", },
+        { id: "Famale4", sex: "Female", status: "Available", price: "$4000", photo: "/assets/available_puppies/espie_shooter/mock.png", },
+      ],
+    },
+  ],
+  contracts: [],
+  
 contractsImportant: [
   "Deposits are non-refundable under any circumstances, but may be transferable to a future puppy's deposit if the breeder agrees.",
   "All sales and services are governed by signed contracts. Website content is informational and may change.",
