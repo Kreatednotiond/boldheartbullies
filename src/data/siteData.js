@@ -272,7 +272,7 @@ export const SITE_DATA = {
         ],
       },
       available: [
-        { id: "male1", sex: "Male", status: "Reserved", price: "Reserved", },
+        { id: "male1", sex: "Male", status: "Reserved", price: "Reserved", photo: "/assets/available_puppies/espie_shooter/1.jpg" },
         { id: "male2", sex: "Male", status: "Available", price: "$3000", photo: "/assets/available_puppies/espie_shooter/2.jpg", },
         { id: "male3", sex: "Male", status: "Available", price: "$3000", photo: "/assets/available_puppies/espie_shooter/3.jpg", },
         { id: "Famale1", sex: "Female", status: "Available", price: "$4000", photo: "/assets/available_puppies/espie_shooter/4.jpg", },
