@@ -275,7 +275,7 @@ export const SITE_DATA = {
         { id: "male1", sex: "Male", status: "Reserved", price: "Reserved", },
         { id: "male2", sex: "Male", status: "Available", price: "$3000", photo: "/assets/available_puppies/espie_shooter/2.jpg", },
         { id: "male3", sex: "Male", status: "Available", price: "$3000", photo: "/assets/available_puppies/espie_shooter/3.jpg", },
-        { id: "Famale1", sex: "Female", status: "Reserved", price: "$4000", photo: "/assets/available_puppies/espie_shooter/4.jpg", },
+        { id: "Famale1", sex: "Female", status: "Available", price: "$4000", photo: "/assets/available_puppies/espie_shooter/4.jpg", },
         { id: "Famale2", sex: "Female", status: "Available", price: "$4000", photo: "/assets/available_puppies/espie_shooter/5.jpg", },
         { id: "Famale3", sex: "Female", status: "Available", price: "$4000", photo: "/assets/available_puppies/espie_shooter/6.jpg", },
         { id: "Famale4", sex: "Female", status: "Available", price: "$4000", photo: "/assets/available_puppies/espie_shooter/7.jpg", },
