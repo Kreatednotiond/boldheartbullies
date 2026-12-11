@@ -12,18 +12,51 @@ function fmtDate(value) {
   return d.toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" });
 }
 
-export default function Breedings({ onImage }) {
+export default function Breedings({ onImage, go }) {
   const dams = SITE_DATA.dams || [];
+  const whelped = dams.filter((d) => d.whelpedBreeding);
   const confirmed = dams.filter((d) => d.confirmedBreeding);
   const pending = dams.filter((d) => d.pendingBreeding);
   const planned = dams.filter((d) => d.plannedBreeding);
 
   const BreedingCard = ({ dam, type }) => {
-    const b = type === "confirmed" ? dam.confirmedBreeding : type === "pending" ? dam.pendingBreeding : dam.plannedBreeding;
-    if (!b) return null;
-    const title = type === "confirmed" ? "Confirmed" : type === "pending" ? "Pending" : "Planned";
-    const datesText = b.dates?.length ? fmtDate(b.dates) : b.dueDates ? fmtDate(b.dueDates) : b.timing || "";
-    const dateLabel = type === "pending" ? "AI Dates:" : type === "confirmed" ? "Due Date:" : "Timing:";
+    const b =
+  type === "whelped"
+    ? dam.whelpedBreeding
+    : type === "confirmed"
+    ? dam.confirmedBreeding
+    : type === "pending"
+    ? dam.pendingBreeding
+    : dam.plannedBreeding;
+
+if (!b) return null;
+
+const title =
+  type === "whelped"
+    ? "Puppies Delivered"
+    : type === "confirmed"
+    ? "Confirmed"
+    : type === "pending"
+    ? "Pending"
+    : "Planned";
+
+const datesText =
+  type === "whelped"
+    ? fmtDate(b.whelpedDate)
+    : type === "confirmed"
+    ? fmtDate(b.dueDates)
+    : type === "pending"
+    ? fmtDate(b.dates)
+    : b.timing || "";
+
+const dateLabel =
+  type === "whelped"
+    ? "Date Whelped:"
+    : type === "confirmed"
+    ? "Due Date:"
+    : type === "pending"
+    ? "AI Dates:"
+    : "Timing:";
     const reserveSubject = b.reserveSubject || `Reserve a Pick - ${dam.name} x ${b.stud}`;
     const reserveBody = `Hello Bold Heart Bullies,\n\nI am interested in reserving a pick from the ${dam.name} x ${b.stud} litter.\n\nPlease let me know what picks are currently available and how to submit a deposit.\n\nThank you.`;
 
@@ -37,6 +70,21 @@ export default function Breedings({ onImage }) {
                 <b style={{ color: "var(--text)" }}>Method:</b> {b.method || "—"}<br />
                 <b style={{ color: "var(--text)" }}>{dateLabel}</b> {datesText || "—"}<br />
                 <b style={{ color: "var(--text)" }}>Status:</b> {b.status || title}
+                {b.litterSize ? (
+                  <>
+                  <br />
+                  <b style={{ color: "var(--text)" }}>Litter Size:</b>{" "}
+                  {b.litterSize}
+                  </>
+                ) : null}
+                
+                {b.price ? (
+                  <>
+                  <br />
+                  <b style={{ color: "var(--text)" }}>Pricing:</b>{" "}
+                  {b.price}
+                  </>
+                ) : null}
                 {b.picks ? <><br /><b style={{ color: "var(--text)" }}>Picks:</b> {b.picks}</> : null}
                 {b.depositNote ? <><br /><b style={{ color: "var(--text)" }}>Deposit Info:</b> {b.depositNote}</> : null}
               </>
@@ -47,11 +95,27 @@ export default function Breedings({ onImage }) {
               </>
             )}
           </p>
-          {b.reserveSubject || b.picks || b.depositNote ? (
-            <button className="btn primary" style={{ marginTop: 10 }} onClick={() => {
-              window.location.href = `mailto:${SITE_DATA.brand.email}?subject=${encodeURIComponent(reserveSubject)}&body=${encodeURIComponent(reserveBody)}`;
-            }}>Reserve a Pick</button>
-          ) : null}
+          {type === "whelped" ? (
+  <button
+    className="btn primary"
+    style={{ marginTop: 10 }}
+    onClick={() => {
+      if (go) go("puppies");
+    }}
+  >
+    View Available Puppies
+  </button>
+) : b.reserveSubject || b.picks || b.depositNote ? (
+  <button
+    className="btn primary"
+    style={{ marginTop: 10 }}
+    onClick={() => {
+      window.location.href = `mailto:${SITE_DATA.brand.email}?subject=${encodeURIComponent(reserveSubject)}&body=${encodeURIComponent(reserveBody)}`;
+    }}
+  >
+    Reserve a Pick
+  </button>
+) : null}
           {(b.studHero || b.damHero || dam.hero) ? (
             <>
               <div className="badge" style={{ marginTop: 14 }}>Dam & Stud</div>
@@ -114,8 +178,27 @@ export default function Breedings({ onImage }) {
     <div className="container">
       <div className="section">
         <h2>Breedings</h2>
-        <p className="breeding-message">Pending, confirmed, and planned breedings.</p>
+        <p className="breeding-message">
+  Whelped litters, confirmed, pending, and planned breedings.
+</p>
       </div>
+      <div className="section">
+  <h2>Whelped Litters</h2>
+
+  {!whelped.length ? (
+    <p className="breeding-message">
+      No recently whelped litters listed right now.
+    </p>
+  ) : null}
+
+  {whelped.map((dam) => (
+    <BreedingCard
+      key={dam.id}
+      dam={dam}
+      type="whelped"
+    />
+  ))}
+</div>
       <div className="section">
         <h2>Confirmed</h2>
         {!confirmed.length ? <p className="breeding-message">No confirmed breedings listed yet.</p> : null}

@@ -3,10 +3,16 @@ import { SITE_DATA } from "../data/siteData.js";
 import DogCard from "../components/DogCard.jsx";
 import ImageGrid from "../components/ImageGrid.jsx";
 
-function fmtDate(iso) {
-  if (!iso) return "";
+function fmtDate(value) {
+  if (!value) return "";
 
-  const d = new Date(iso + "T00:00:00");
+  if (Array.isArray(value)) {
+    return value.map(fmtDate).join(", ");
+  }
+
+  const d = new Date(String(value) + "T00:00:00");
+
+  if (isNaN(d.getTime())) return String(value);
 
   return d.toLocaleDateString(undefined, {
     year: "numeric",
@@ -182,23 +188,27 @@ export default function Dams({ route, go, onImage }) {
 
 
                 {/* =================================================
-                    CONFIRMED OR PENDING BREEDING
-                ================================================= */}
-                {dog.confirmedBreeding ||
-                dog.pendingBreeding ? (
-                  <>
-                    <hr />
+    WHELPED, CONFIRMED OR PENDING BREEDING
+================================================= */}
+{dog.whelpedBreeding ||
+dog.confirmedBreeding ||
+dog.pendingBreeding ? (
+  <>
+    <hr />
 
-                    <div className="badge">
-                      {dog.confirmedBreeding
-                        ? "Confirmed Breeding"
-                        : "Pending Breeding"}
-                    </div>
+    <div className="badge">
+      {dog.whelpedBreeding
+        ? "Whelped Litter"
+        : dog.confirmedBreeding
+        ? "Confirmed Breeding"
+        : "Pending Breeding"}
+    </div>
 
-                    {(() => {
-                      const breeding =
-                        dog.confirmedBreeding ||
-                        dog.pendingBreeding;
+    {(() => {
+      const breeding =
+        dog.whelpedBreeding ||
+        dog.confirmedBreeding ||
+        dog.pendingBreeding;
 
                       return (
                         <>
@@ -252,9 +262,7 @@ export default function Dams({ route, go, onImage }) {
                                 >
                                   Breeding Dates:
                                 </b>{" "}
-                                {breeding.dates
-                                  .map(fmtDate)
-                                  .join(", ")}
+                                {fmtDate(breeding.dates)}
                                 <br />
                               </>
                             ) : null}
@@ -270,29 +278,81 @@ export default function Dams({ route, go, onImage }) {
                                 >
                                   Due Date:
                                 </b>{" "}
-                                {breeding.dueDates
-                                  .map(fmtDate)
-                                  .join(", ")}
+                                {fmtDate(breeding.dueDates)}
                                 <br />
                               </>
                             ) : null}
 
-                            {breeding.status ? (
-                              <>
-                                <b
-                                  style={{
-                                    color:
-                                      "var(--text)",
-                                  }}
-                                >
-                                  Status:
-                                </b>{" "}
-                                {breeding.status}
-                              </>
-                            ) : null}
+                            {breeding.whelpedDate ? (
+  <>
+    <b style={{ color: "var(--text)" }}>
+      Date Whelped:
+    </b>{" "}
+    {fmtDate(breeding.whelpedDate)}
+    <br />
+  </>
+) : null}
+
+{breeding.status ? (
+  <>
+    <b style={{ color: "var(--text)" }}>
+      Status:
+    </b>{" "}
+    {breeding.status}
+    <br />
+  </>
+) : null}
+
+{breeding.litterSize ? (
+  <>
+    <b style={{ color: "var(--text)" }}>
+      Litter Size:
+    </b>{" "}
+    {breeding.litterSize}
+    <br />
+  </>
+) : null}
+
+{breeding.price ? (
+  <>
+    <b style={{ color: "var(--text)" }}>
+      Pricing:
+    </b>{" "}
+    {breeding.price}
+    <br />
+  </>
+) : null}
+
+{breeding.picks ? (
+  <>
+    <b style={{ color: "var(--text)" }}>
+      Picks:
+    </b>{" "}
+    {breeding.picks}
+    <br />
+  </>
+) : null}
+
+{breeding.depositNote ? (
+  <>
+    <b style={{ color: "var(--text)" }}>
+      Deposit Info:
+    </b>{" "}
+    {breeding.depositNote}
+    <br />
+  </>
+) : null}
 
                           </p>
-
+{dog.whelpedBreeding ? (
+  <button
+    className="btn primary"
+    style={{ marginTop: 10, marginBottom: 12 }}
+    onClick={() => go("/puppies")}
+  >
+    View Available Puppies
+  </button>
+) : null}
 
                           {/* STUD PHOTO */}
                           {breeding.studHero ? (

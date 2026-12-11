@@ -136,22 +136,23 @@ export const SITE_DATA = {
       gallery: ["/assets/dogs/dams/espie/1.jpg",
         "/assets/dogs/dams/espie/2.jpg",
       ],
-      confirmedBreeding: {
-        stud: "Shooter (Outside stud — owned by Indian Creek Kennels)",
-        method: "Artificial Insemination (AI)",
-        dates: ["2026-12-08"],
-        dueDates: ["2026-12-08"],
-        status: "Pregnancy confirmed",
-        picks: "1st Pick Available | 3rd pick Available | 5th pick Available | 7th pick Available",
-        depositNote: "$500 non-refundable deposit required to reserve a pick. Remaining balance due before puppy pickup.",
-        studHero: "/assets/dogs/outside/shooter/hero.jpeg",
-        matingSimulator: [
-          "/assets/breedings/espie_shooter/1.png",
-          "/assets/breedings/espie_shooter/2.JPEG",
-        ],
-
-        reserveSubjest: "Puppy Reservation Inquiry",
-    },
+      whelpedBreeding: {
+  stud: "Shooter (Outside stud — owned by Indian Creek Kennels)",
+  method: "Artificial Insemination (AI)",
+  dates: ["2026-10-07", "2026-10-08"],
+  whelpedDate: "2026-12-07",
+  status: "Puppies Delivered",
+  litterSize: "7 Puppies (3 Males, 4 Females)",
+  price: "Males: $3,000 | Females: $4,000",
+  picks: "Now accepting reservations",
+  depositNote: "$500 non-refundable deposit required to reserve a pick. Remaining balance due before puppy pickup.",
+  studHero: "/assets/dogs/outside/shooter/hero.jpeg",
+  matingSimulator: [
+    "/assets/breedings/espie_shooter/1.png",
+    "/assets/breedings/espie_shooter/2.JPEG",
+  ],
+  reserveSubject: "Puppy Reservation Inquiry",
+},
   },
 
   {

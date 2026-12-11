@@ -40,7 +40,7 @@ export default function App() {
 
       {route === "/" && <Home go={go} onImage={setLightboxSrc} />}
       {route === "/puppies" && <Puppies go={go} onImage={setLightboxSrc} />}
-      {route === "/breedings" && <Breedings onImage={setLightboxSrc} />}
+      {route === "/breedings" && <Breedings go={go} onImage={setLightboxSrc} />}
 
       {route.startsWith("/dams") && <Dams route={route} go={go} onImage={setLightboxSrc} />}
       {route.startsWith("/studs") && <Studs route={route} go={go} onImage={setLightboxSrc} />}
