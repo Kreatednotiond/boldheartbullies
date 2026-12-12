@@ -181,7 +181,7 @@ export const SITE_DATA = {
         studHero: "/assets/dogs/outside/hank/hank.jpg",
         matingSimulator: [
           "/assets/breedings/millie_hank/simulator.png",
-          "/assets/breedings/millie_hank/2.JPEG",
+          "/assets/breedings/millie_hank/1.JPEG",
         ],
         reserveSubjest: "Puppy Reservation Inquiry",
     },
@@ -286,6 +286,34 @@ export const SITE_DATA = {
         { id: "Famale2", sex: "Female", status: "Available", price: "$4000", photo: "/assets/available_puppies/espie_shooter/5.jpg", },
         { id: "Famale3", sex: "Female", status: "Available", price: "$4000", photo: "/assets/available_puppies/espie_shooter/6.jpg", },
         { id: "Famale4", sex: "Female", status: "Available", price: "$4000", photo: "/assets/available_puppies/espie_shooter/7.jpg", },
+      ],
+    },
+    {
+      id: "Stormi-Gizmo-2026",
+      title: "Stormi x Gizmo",
+      birthDate: "2026-12-09",
+      count: "4",
+      price: "Males: $2500 | Females: $3000",
+      description: "Now accepting deposits and reservations",
+
+      featuredImage:
+      "/assets/breedings/stormi_gizmo/1.PNG",
+
+      parents: {
+        sire: { name: "Gizmo", hero: "/assets/dogs/outside/gizmo/hero.JPEG" },
+        dam: { name: "Stormi", hero: "/assets/dogs/dams/stormi/hero.jpg" },
+      },
+      pedigree: {
+        name: "Pedigree",
+        photos: [
+          "/assets/breedings/stormi_gizmo/1.PNG",
+        ],
+      },
+      available: [
+        { id: "male1", sex: "Male", status: "Available", price: "$2500", photo: "/assets/available_puppies/stormi_gizmo/mock.png" },
+        { id: "male2", sex: "Male", status: "Available", price: "$2500", photo: "/assets/available_puppies/stormi_gizmo/mock.png", },
+        { id: "Famale1", sex: "Female", status: "Available", price: "$3000", photo: "/assets/available_puppies/stormi_gizmo/mock.png", },
+        { id: "Famale2", sex: "Female", status: "Available", price: "$3000", photo: "/assets/available_puppies/stormi_gizmo/mock.png", },
       ],
     },
   ],
