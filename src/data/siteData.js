@@ -181,7 +181,7 @@ export const SITE_DATA = {
         studHero: "/assets/dogs/outside/hank/hank.jpg",
         matingSimulator: [
           "/assets/breedings/millie_hank/simulator.png",
-          "/assets/breedings/millie_hank/1.jpg",
+          "/assets/breedings/millie_hank/2.JPEG",
         ],
         reserveSubjest: "Puppy Reservation Inquiry",
     },
@@ -247,6 +247,9 @@ export const SITE_DATA = {
   picks: "All picks are Available",
   depositNote: "$500 non-refundable deposit required to reserve a pick. Remaining balance due before puppy pickup.",
   studHero: "/assets/dogs/outside/gizmo/hero.JPEG",
+  matingSimulator: [
+    "/assets/breedings/stormi_gizmo/1.PNG",
+  ],
   
   reserveSubject: "Puppy Reservation Inquiry",
       },
