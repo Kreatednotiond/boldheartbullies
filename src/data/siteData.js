@@ -301,7 +301,7 @@ export const SITE_DATA = {
 
       parents: {
         sire: { name: "Gizmo", hero: "/assets/dogs/outside/gizmo/hero.JPEG" },
-        dam: { name: "Stormi", hero: "/assets/dogs/dams/stormi/hero.jpg" },
+        dam: { name: "Stormi", hero: "/assets/dogs/dams/stromi/hero.jpg" },
       },
       pedigree: {
         name: "Pedigree",
