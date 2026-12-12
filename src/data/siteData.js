@@ -194,6 +194,7 @@ export const SITE_DATA = {
       dob: "2023-04-28",
       owner: "Bold Heart Bullies",
       status: "Proven Dam",
+      hideFromDams: true,
       hero: "/assets/dogs/dams/lotty/hero.jpg",
 
       pastLitter: {

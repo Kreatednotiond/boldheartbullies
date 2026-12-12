@@ -749,11 +749,13 @@ dog.pendingBreeding ? (
   // =========================================================
 
   const bullies = dams.filter(
-    (d) => d.breed === "American Bully"
+    (d) => d.breed === "American Bully" &&
+    !d.hideFromDams
   );
 
   const frenchies = dams.filter(
-    (d) => d.breed === "French Bulldog"
+    (d) => d.breed === "French Bulldog" &&
+    !d.hideFromDams
   );
 
   return (
