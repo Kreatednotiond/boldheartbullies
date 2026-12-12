@@ -129,10 +129,10 @@ export const SITE_DATA = {
       dob: "2025-03-17",
       color: "Blue Tri",
       owner: "Bold Heart Bullies",
-      status: "Young Prospect",
+      status: "Proven Producer",
       hero: "/assets/dogs/dams/espie/heroo.jpg",
       dna: "/assets/dogs/dams/espie/dna.png",
-      note: "Espie has not had any previous litters.",
+      
       gallery: ["/assets/dogs/dams/espie/1.jpg",
         "/assets/dogs/dams/espie/2.jpg",
       ],
@@ -144,7 +144,7 @@ export const SITE_DATA = {
   status: "Puppies Delivered",
   litterSize: "7 Puppies (3 Males, 4 Females)",
   price: "Males: $3,000 | Females: $4,000",
-  picks: "Now accepting reservations",
+  picks: "3rd, 5th and 7th picks Available",
   depositNote: "$500 non-refundable deposit required to reserve a pick. Remaining balance due before puppy pickup.",
   studHero: "/assets/dogs/outside/shooter/hero.jpeg",
   matingSimulator: [
@@ -236,16 +236,19 @@ export const SITE_DATA = {
 
 
       ],
-      confirmedBreeding: {
-        stud: "Gizmo (Outside stud — owned by Central Frenchie Haven)",
-        method: "Artificial Insemination (AI)",
-        dates: ["2026-12-07"],
-        dueDates: ["2026-12-07"],
-        status: "Pregnancy confirmed",
-        picks: "2nd Pick Available | 3rd pick Available | 4th pick Available",
-        depositNote: "$500 non-refundable deposit required to reserve a pick. Remaining balance due before puppy pickup.",
-        studHero: "/assets/dogs/outside/gizmo/hero.JPEG",
-        reserveSubject: "Puppy Reservation Inquiry",
+      whelpedBreeding: {
+  stud: "Gizmo (Outside stud — owned by Central Frenchie Haven)",
+  method: "Artificial Insemination (AI)",
+  dates: ["2026-10-06", "2026-10-07"],
+  whelpedDate: "2026-12-09",
+  status: "Puppies Delivered",
+  litterSize: "4 Puppies (2 Males, 2 Females)",
+  price: "Males: $2,500 | Females: $3,000",
+  picks: "All picks are Available",
+  depositNote: "$500 non-refundable deposit required to reserve a pick. Remaining balance due before puppy pickup.",
+  studHero: "/assets/dogs/outside/gizmo/hero.JPEG",
+  
+  reserveSubject: "Puppy Reservation Inquiry",
       },
     },
   ],
