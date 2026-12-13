@@ -313,10 +313,10 @@ export const SITE_DATA = {
         ],
       },
       available: [
-        { id: "male1", sex: "Male", status: "Available", price: "$2500", photo: "/assets/available_puppies/stormi_gizmo/mock.png" },
-        { id: "male2", sex: "Male", status: "Available", price: "$2500", photo: "/assets/available_puppies/stormi_gizmo/mock.png", },
-        { id: "Famale1", sex: "Female", status: "Available", price: "$3000", photo: "/assets/available_puppies/stormi_gizmo/mock.png", },
-        { id: "Famale2", sex: "Female", status: "Available", price: "$3000", photo: "/assets/available_puppies/stormi_gizmo/mock.png", },
+        { id: "male1", sex: "Male", status: "Available", price: "$2500", photo: "/assets/available_puppies/stormi_gizmo/1.jpeg" },
+        { id: "male2", sex: "Male", status: "Available", price: "$2500", photo: "/assets/available_puppies/stormi_gizmo/2.jpeg", },
+        { id: "Famale1", sex: "Female", status: "Available", price: "$3000", photo: "/assets/available_puppies/stormi_gizmo/3.jpeg", },
+        { id: "Famale2", sex: "Female", status: "Available", price: "$3000", photo: "/assets/available_puppies/stormi_gizmo/4.jpeg", },
       ],
     },
     {
