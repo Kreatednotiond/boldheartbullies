@@ -149,7 +149,7 @@ export const SITE_DATA = {
   studHero: "/assets/dogs/outside/shooter/hero.jpeg",
   matingSimulator: [
     "/assets/breedings/espie_shooter/1.png",
-    "/assets/breedings/espie_shooter/2.JPEG",
+    "/assets/breedings/espie_shooter/2.jpg",
   ],
   reserveSubject: "Puppy Reservation Inquiry",
 },
@@ -269,7 +269,7 @@ export const SITE_DATA = {
       description: "Now accepting deposits and reservations",
 
       featuredImage:
-      "/assets/breedings/espie_shooter/2.JPEG",
+      "/assets/breedings/espie_shooter/2.jpg",
 
       parents: {
         sire: { name: "Shooter", hero: "/assets/dogs/outside/shooter/hero.jpeg" },
@@ -278,7 +278,7 @@ export const SITE_DATA = {
       pedigree: {
         name: "Pedigree",
         photos: [
-          "/assets/breedings/espie_shooter/2.JPEG",
+          "/assets/breedings/espie_shooter/2.jpg",
         ],
       },
       available: [
