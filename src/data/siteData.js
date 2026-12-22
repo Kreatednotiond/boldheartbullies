@@ -314,7 +314,7 @@ export const SITE_DATA = {
       },
       available: [
         { id: "male1", sex: "Male", status: "Available", price: "$2500", photo: "/assets/available_puppies/stormi_gizmo/1.1.jpg" },
-        { id: "male2", sex: "Male", status: "Available", price: "$2500", photo: "/assets/available_puppies/stormi_gizmo/2..1jpg", },
+        { id: "male2", sex: "Male", status: "Available", price: "$2500", photo: "/assets/available_puppies/stormi_gizmo/2.1.jpg", },
         { id: "Famale1", sex: "Female", status: "Available", price: "$3000", photo: "/assets/available_puppies/stormi_gizmo/3.1.jpg", },
         { id: "Famale2", sex: "Female", status: "Available", price: "$3000", photo: "/assets/available_puppies/stormi_gizmo/4.1.jpg", },
       ],
