@@ -287,7 +287,7 @@ export const SITE_DATA = {
         { id: "male3", sex: "Male", status: "Available", price: "$3000", photo: "/assets/available_puppies/espie_shooter/3.1.jpg", },
         { id: "Famale1", sex: "Female", status: "Reserved", price: "Reserved", photo: "/assets/available_puppies/espie_shooter/4.1.jpg", },
         { id: "Famale2", sex: "Female", status: "Available", price: "$4000", photo: "/assets/available_puppies/espie_shooter/5.1.jpg", },
-        { id: "Famale3", sex: "Female", status: "Available", price: "$4000", photo: "/assets/available_puppies/espie_shooter/6.1.jpg", },
+        { id: "Famale3", sex: "Female", status: "Reserved", price: "Reserved", photo: "/assets/available_puppies/espie_shooter/6.1.jpg", },
         { id: "Famale4", sex: "Female", status: "Available", price: "$4000", photo: "/assets/available_puppies/espie_shooter/7.1.jpg", },
       ],
     },
@@ -315,7 +315,7 @@ export const SITE_DATA = {
       available: [
         { id: "male1", sex: "Male", status:"Reserved", price: "Reserved", photo: "/assets/available_puppies/stormi_gizmo/1.jpg" },
         { id: "male2", sex: "Male", status: "Available", price: "$2500", photo: "/assets/available_puppies/stormi_gizmo/2.jpg", },
-        { id: "Famale1", sex: "Female", status: "Available", price: "$3000", photo: "/assets/available_puppies/stormi_gizmo/3.jpg", },
+        { id: "Famale1", sex: "Female", status: "Reserved", price: "Reserved", photo: "/assets/available_puppies/stormi_gizmo/3.jpg", },
         { id: "Famale2", sex: "Female", status: "Available", price: "$3000", photo: "/assets/available_puppies/stormi_gizmo/4.jpg", },
       ],
     },
